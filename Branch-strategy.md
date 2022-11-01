@@ -1,0 +1,4 @@
+- Simple branch strategy, where git flow isn't used. 
+- Main for release, should never be pushed directly and should only get pull requests
+- Dev for dev build, should function in a similar way as main
+- Individual branches for every feature to be implemented
