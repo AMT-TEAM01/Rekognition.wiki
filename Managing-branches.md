@@ -15,3 +15,7 @@ Current status of the build. Should function in a similar way as main : avoid pu
 ### Feature
 
 Individual branches for every feature to be implemented. One is free to manage those branches as they see fit. There is no personal branch for development. 
+
+## Restrictions
+
+Currently, there are no restrictions implemented on the branches. It us up to the developer to be careful not to do the wrong thing.
