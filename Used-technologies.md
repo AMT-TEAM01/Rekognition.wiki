@@ -14,4 +14,4 @@ The tests are using jUnit 5. The deployment is made using shade plugin, so all t
 
 ## Json
 
-We use Jackson for json parsing. 
+We use Jackson for json parsing. This technology was used in a previous work, and we didn't feel like reinventing the wheel.
