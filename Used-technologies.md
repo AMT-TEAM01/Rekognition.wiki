@@ -9,3 +9,9 @@ It is true that we do need to use github to merge/delete branches, and that the 
 ## Build, test, deploy
 
 We use Maven for those purposes. It is a very standardized tool, and the current scope of the project doesn't require us to use a more specific tool. We also doubt that we will need more. 
+
+The tests are using jUnit 5. The deployment is made using shade plugin, so all the dependencies are also downloaded. This allows the jar to run independently from the IDE.
+
+## Json
+
+We use Jackson for json parsing. 
