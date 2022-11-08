@@ -1,4 +1,4 @@
-We use standard naming conventions
+We use standard naming conventions.
 
 # Variables, functions
 
@@ -8,3 +8,5 @@ We use standard naming conventions
 It is important to give short, but also descriptive names
 
 # Files and packages
+
+Files and packages are names in UpperCamelCase
