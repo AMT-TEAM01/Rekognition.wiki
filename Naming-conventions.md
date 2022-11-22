@@ -9,4 +9,8 @@ It is important to give short, but also descriptive names
 
 # Files and packages
 
-Files and packages are names in UpperCamelCase
+Class files are names in UpperCamelCase
+
+Package files are in lowerCamelCase
+
+Additional files are in lowerCamelCase
